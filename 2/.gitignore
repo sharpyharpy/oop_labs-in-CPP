@@ -1,0 +1,11 @@
+build/
+.vscode
+html/
+latex/
+Doxyfile
+*.gcno
+*.gcda
+test
+*.css
+*.html
+
